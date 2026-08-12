@@ -27,4 +27,8 @@ demo = gr.Interface(
 )
 
 if __name__ == "__main__":
-    demo.launch()
+    # server_name="0.0.0.0" is required when running inside Docker so the
+    # port mapping (-p 7860:7860) can actually reach the app. Hugging Face
+    # Spaces manages networking itself and ignores this, so it's safe to
+    # keep for both environments.
+    demo.launch(server_name="0.0.0.0", server_port=7860)
