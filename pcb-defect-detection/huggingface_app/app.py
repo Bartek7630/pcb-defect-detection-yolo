@@ -20,10 +20,10 @@ def predict_pcb(image):
 
 demo = gr.Interface(
     fn=predict_pcb,
-    inputs=gr.Image(type="pil", label="Wgraj zdjęcie płytki PCB"),
-    outputs=gr.Image(type="numpy", label="Wykryte defekty"),
-    title="Automatyczna Inspekcja PCB",
-    description="Wgraj zdjęcie płytki drukowanej, aby wykryć anomalie produkcyjne."
+    inputs=gr.Image(type="pil", label="Upload a photo of a circuit board"),
+    outputs=gr.Image(type="numpy", label="Detected defects"),
+    title="PCB Defect Detection",
+    description="Upload a photo of a printed circuit board to find six types of defects."
 )
 
 if __name__ == "__main__":
